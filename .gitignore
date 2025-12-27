@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+pyvenv.cfg
+
+# Environment variables
+env
+.env
+
+# Vector database / generated data
+vectorstore/
